@@ -1,0 +1,13 @@
+services:
+  studio:
+    build: .
+    ports:
+      - "127.0.0.1:4317:4317"
+    environment:
+      HOST: 0.0.0.0
+      NODE_ENV: development
+      DEMO: "1"
+    volumes:
+      - studio-data:/studio/data
+volumes:
+  studio-data:

@@ -1,0 +1,30 @@
+{
+  "name": "data-mapping-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file-if-exists=.env server.js",
+    "seed": "node seed.js",
+    "build": "node build.js",
+    "test": "node --test tests/*.test.js",
+    "perf": "node tests/perf.js",
+    "e2e": "node tests/browser.js",
+    "typecheck": "node typecheck.cjs",
+    "samples": "node samples.js"
+  },
+  "dependencies": {
+    "lucide": "1.8.0",
+    "jszip": "3.10.1",
+    "xml-js": "1.6.11",
+    "pdf-lib": "1.17.1"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.0.0"
+  }
+}

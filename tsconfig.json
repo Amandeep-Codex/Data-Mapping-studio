@@ -1,0 +1,1 @@
+{"compilerOptions":{"allowJs":true,"checkJs":true,"noEmit":true,"target":"ESNext","module":"NodeNext","moduleResolution":"NodeNext","skipLibCheck":true,"strict":false,"types":["node"]},"include":["public/engine.js","db.js","seed.js","formats.js","server.js","public/app.js"]}
